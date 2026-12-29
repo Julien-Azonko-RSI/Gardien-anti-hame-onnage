@@ -1,0 +1,13 @@
+From: Support <support@examp1e-security.test>
+Reply-To: account-check@unrelated.test
+To: user@example.net
+Subject: URGENT - vérifiez votre compte immédiatement
+Date: Mon, 02 Nov 2026 09:00:00 +0000
+Authentication-Results: mx.example.net; spf=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dernier avertissement : votre compte sera suspendu.</p>
+<p><a href="http://192.0.2.55/verify">Vérifiez votre compte immédiatement</a></p>
+</body></html>
