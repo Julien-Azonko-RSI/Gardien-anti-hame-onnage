@@ -139,6 +139,7 @@ def analyze_eml(raw: bytes) -> dict:
         "reply_to_mismatch": bool(reply_domain and sender_domain and reply_domain != sender_domain),
         "date": str(msg.get("Date", "")),
         "message_id": str(msg.get("Message-ID", "")),
+        "message_sha256": sha256(raw).hexdigest(),
         "authentication_results": auth_results,
         "received_spf": received_spf,
         "authentication_note": (
