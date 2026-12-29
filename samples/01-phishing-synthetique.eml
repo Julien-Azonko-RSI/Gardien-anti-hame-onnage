@@ -1,0 +1,14 @@
+From: "Support Exemple" <support@examp1e.test>
+Reply-To: assistance@collecte.test
+To: utilisateur@example.test
+Subject: URGENT - Confirmez votre identité
+Date: Tue, 01 Jan 2025 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html>
+  <body>
+    <p>Votre compte sera suspendu. Action requise immédiatement.</p>
+    <p><a href="http://192.0.2.44/connexion">Confirmer mon identité</a></p>
+  </body>
+</html>
