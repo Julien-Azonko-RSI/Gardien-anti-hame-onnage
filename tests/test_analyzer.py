@@ -23,4 +23,4 @@ def test_extracts_html_href_without_rendering():
         b'<html><body><a href="https://example.test/login">Cliquez</a></body></html>'
     )
     result = analyze_eml(raw)
-    assert "https://example.test/login" in result["urls"]
+    assert any(item["url"] == "https://example.test/login" for item in result["urls"])
