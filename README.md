@@ -5,7 +5,7 @@ PhishGuard est un outil local d'aide à l'investigation des courriels suspects. 
 ## Fonctionnalités
 
 - Extraction des en-têtes, du texte, des URL et des métadonnées des pièces jointes.
-- Détection de signaux : divergence From/Reply-To, URL utilisant une adresse IP, punycode, raccourcisseur, langage d'urgence et extensions potentiellement exécutables.
+- Détection de signaux : divergence From/Reply-To, URL utilisant une adresse IP, punycode, raccourcisseur et langage d'urgence.
 - Calcul d'un score explicable sur 100, avec déduplication et plafonnement par catégorie.
 - Export d'un rapport JSON.
 - Interface Streamlit organisée en quatre vues : investigation, authentification, indicateurs et rapport.
